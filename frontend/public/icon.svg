@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+    <rect width="120" height="120" rx="26" fill="#14254b"/>
+
+    <circle cx="77" cy="37" r="19" fill="#ffd276"/>
+
+    <g stroke="#ffd276" stroke-width="3" stroke-linecap="round">
+        <path d="M77 8V13 M77 61V66"/>
+        <path d="M48 37H53 M101 37H106"/>
+        <path d="M56 16L60 20 M94 54L98 58"/>
+        <path d="M98 16L94 20 M60 54L56 58"/>
+    </g>
+
+    <path d="M28 77C9 77 12 51 31 51C31 29 64 27 71 49C97 42 108 77 83 77Z" fill="#e2edff"/>
+
+    <path d="M30 87H86M41 95H75" stroke="#79dcd9" stroke-width="4" stroke-linecap="round"/>
+
+    <text x="60" y="110" font-family="Arial" font-size="9" font-weight="bold" letter-spacing="3" fill="white" text-anchor="middle">AIQ</text>
+</svg>

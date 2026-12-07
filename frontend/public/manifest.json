@@ -1,0 +1,18 @@
+{
+    "name": "WeatherAIQ",
+    "short_name": "WeatherAIQ",
+    "description": "Designed and Developed by Aman Singh",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#14254b",
+    "theme_color": "#14254b",
+    "icons": [
+        {
+            "src": "/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
