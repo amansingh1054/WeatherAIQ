@@ -1,5 +1,11 @@
 import express from 'express';import cors from 'cors';
 const app=express();app.use(cors());const cache=new Map();
+app.get('/api/version', (req, res) => {
+    res.json({
+        app: 'WeatherAIQ',
+        version: '2.0'
+    });
+});
 async function get(url) {
     const response = await fetch(url, {
         signal: AbortSignal.timeout(30000)
