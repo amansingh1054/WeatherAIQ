@@ -423,3 +423,204 @@ main {
         letter-spacing: 2px;
     }
 }
+@media (max-width: 800px) {
+
+    .shell {
+        display: block;
+        width: 100%;
+    }
+
+    aside {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 16px 12px;
+        border-right: none;
+        border-bottom: 1px solid #333d61;
+    }
+
+    .brand {
+        justify-content: center;
+        font-size: 25px;
+    }
+
+    aside > small {
+        display: block;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    nav {
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        margin-top: 18px;
+        padding-bottom: 8px;
+        scrollbar-width: thin;
+    }
+
+    nav button {
+        flex-shrink: 0;
+        padding: 10px 14px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .sidefoot {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+        min-width: 0;
+        padding: 14px;
+    }
+
+    header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+
+    header > div:first-child {
+        grid-column: 1 / -1;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    header p {
+        font-size: 12px;
+    }
+
+    .search {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .search input {
+        width: 100%;
+        min-width: 0;
+        font-size: 16px;
+    }
+
+    .results {
+        left: 0;
+        right: auto;
+        width: 100%;
+        max-height: 280px;
+        overflow-y: auto;
+    }
+
+    .two,
+    .three {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .grid {
+        gap: 14px;
+    }
+
+    section {
+        width: 100%;
+        min-width: 0;
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    h2 {
+        font-size: 17px;
+        overflow-wrap: anywhere;
+    }
+
+    .heroBody {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 16px;
+    }
+
+    .heroBody > .weathericon {
+        width: 80px;
+        height: 80px;
+    }
+
+    .big {
+        font-size: 54px;
+    }
+
+    .metrics {
+        grid-column: 1 / -1;
+        width: 100%;
+        padding: 12px;
+    }
+
+    .airbody {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gauge {
+        width: 145px;
+        height: 145px;
+        margin: auto;
+    }
+
+    .pollutants {
+        width: 100%;
+        min-width: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .days {
+        grid-template-columns: repeat(7, minmax(78px, 1fr));
+        overflow-x: auto;
+        padding-bottom: 10px;
+        scrollbar-width: thin;
+    }
+
+    .saved {
+        flex-wrap: wrap;
+    }
+
+    footer {
+        text-align: center;
+        line-height: 1.8;
+    }
+
+    .developer-watermark {
+        padding: 20px 8px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    main {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    section {
+        padding: 12px;
+    }
+
+    .big {
+        font-size: 46px;
+    }
+
+    .heroBody > .weathericon {
+        width: 65px;
+        height: 65px;
+    }
+
+    .pollutants b {
+        font-size: 12px;
+    }
+}
